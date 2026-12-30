@@ -1,0 +1,6 @@
+{
+  "appId": "com.gudangku.app",
+  "appName": "GudangKu",
+  "webDir": "www",
+  "android": { "adjustMarginsForEdgeToEdge": "auto" }
+}
